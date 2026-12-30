@@ -14,4 +14,4 @@ Les photos restent sur l'ordinateur. Seul le fond de carte IGN est chargé depui
 
 L'import dans CRIMSON reste à valider sur la base formation avant tout usage opérationnel.
 
-Bibliothèque embarquée : Leaflet 1.9.4 (BSD-2). Police : Barlow Semi Condensed (OFL).
+Bibliothèque embarquée : Leaflet 1.9.4 (BSD-2). Polices : Bebas Neue et Barlow Semi Condensed (OFL). Logo : Sapeurs-pompiers de la Gironde, tous droits réservés.
