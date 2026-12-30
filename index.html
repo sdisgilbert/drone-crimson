@@ -851,7 +851,7 @@ async function ajouter(fs){const ko=[];let premier=null;for(const f of fs){try{c
  if(premier)await choisir(premier);if(ko.length)dire('Sans position GPS, donc non placée : '+ko.join(', ')+'. Utiliser le JPG d\'origine, pas une copie passée par messagerie.',9000)}
 $('fichiers').onchange=e=>{ajouter([...e.target.files]);e.target.value=''};
 for(const t of['dragover','drop','dragleave'])addEventListener(t,e=>{e.preventDefault();$('depot').classList.toggle('survol',t==='dragover');if(t==='drop')ajouter([...e.dataTransfer.files].filter(f=>/jpe?g$/i.test(f.name)))});
-$('copier').onclick=async()=>{const v=vise(sel),t=`Drone : ${deg([sel.lat,sel.lon])}`+(v?`\nEndroit photographié : ${deg(v)}`:'');try{await navigator.clipboard.writeText(t);dire('Coordonnées copiées')}catch{prompt('Coordonnées',t)}};
+$('copier').onclick=async()=>{const v=vise(sel),t=`Drone : ${deg([sel.lat,sel.lon])}`+(v?`\nEndroit photographié : ${deg(v)}`:'');try{await navigator.clipboard.writeText(t);dire('Coordonnées copiées')}catch{const a=document.createElement('textarea');a.value=t;document.body.append(a);a.select();const ok=document.execCommand('copy');a.remove();dire(ok?'Coordonnées copiées':'Copie bloquée par le navigateur : ouvrir l\'outil dans un nouvel onglet')}};
 /* ---------- fichiers ---------- */
 function enregistrer(blob,nom){const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=nom;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),60000);dire(nom+' enregistré')}
 const base=p=>p.nom.replace(/\.[^.]+$/,'').replace(/[^\w.-]+/g,'_');
