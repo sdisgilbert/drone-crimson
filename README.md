@@ -2,7 +2,7 @@
 
 Place des photos de drone sur la carte et produit les fichiers à glisser dans la SITAC de CRIMSON Tactic.
 
-**Ouvrir l'outil : https://batex23.github.io/drone-crimson/**
+**Ouvrir l'outil : https://sdisgilbert.github.io/drone-crimson/**
 
 - **Points photo** : position du drone, axe de vue et zone vue, en KML ou KMZ.
 - **Fond de carte** : photo prise caméra à -90°, enregistrée en GeoTIFF Lambert 93 (EPSG:2154).
